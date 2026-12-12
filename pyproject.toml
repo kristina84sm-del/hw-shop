@@ -11,3 +11,5 @@ dependencies = []
 
 [tool.setuptools.packages.find]
 include = ["shop*"]
+[tool.ruff]
+exclude = ["hw_smirnova.ipynb", ".venv"]

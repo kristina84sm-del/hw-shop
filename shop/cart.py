@@ -1,10 +1,13 @@
+from typing import Self
+
 from shop.products import Product
+
 
 class Cart:
     def __init__(self) -> None:
         self._products: list[Product] = []
 
-    def __iadd__(self, product: Product) -> "Cart":
+    def __iadd__(self, product: Product) -> Self:
         self._products.append(product)
         return self
 

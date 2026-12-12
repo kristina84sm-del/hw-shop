@@ -1,5 +1,6 @@
 from shop.cart import Cart
 
+
 class PercentageCoupon:
     def __init__(self, percent: float) -> None:
         if not (0 <= percent <= 100):

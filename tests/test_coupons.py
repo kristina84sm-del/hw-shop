@@ -1,6 +1,6 @@
 import pytest
 
-from shop import Cart, FixedCoupon, PercentageCoupon
+from shop import FixedCoupon, PercentageCoupon
 
 
 def test_percent_discount(cart):
