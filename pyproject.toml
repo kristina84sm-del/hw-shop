@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hw-shop-kristina84sm-del"
+version = "0.1.0"
+description = "Онлайн-магазин из ДЗ по ООП: пакет с тестами"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["shop*"]
+[tool.ruff]
+exclude = ["hw_smirnova.ipynb", ".venv"]
